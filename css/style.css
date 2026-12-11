@@ -1,261 +1,74 @@
+
 :root {
-    --color-primary: #1e3a8a;
-    --color-primary-hover: #1e40af;
-    --color-dark: #0f172a;
-    --color-text: #1e293b;
-    --color-muted: #475569;
-    --color-subtle: #64748b;
-    --color-border: #e2e8f0;
+    --color-primary: #981b30;
+    --color-primary-hover: #751326;
+    --color-dark: #1c1717;
+    --color-text: var(--color-dark);
+    --color-muted: #514747;
+    --color-subtle: #625454;
+    --color-border: #e0d4d4;
     --color-surface: #ffffff;
-    --color-page: #f8fafc;
-    --color-tint: #eff6ff;
-    --color-focus: #93c5fd;
-    --radius: 8px;
+    --color-page: #f8f4ef;
+    --color-tint: #f1e3e3;
+    --color-focus: var(--color-primary);
+
+    --font-heading: Georgia, serif;
+    --font-body: Arial, sans-serif;
+
+    --radius: 12px;
+    --container-width: 1800px;
 }
 
-/* ========================================================================
-   CCCS 101: Introduction to Computing
-   Lesson      : Web Development Fundamentals: Tools, HTML5 Semantics, and CSS Layouts
-   Section     : 11. Hands-on Laboratory Exercise 4: Constructing a Multi-Page Semantic Website
-   File        : css/lab4-base.css
-   Description : A copy of the Laboratory Exercise 4 stylesheet. eportfolio-
-                 additions.css loads after it and adds the e-portfolio rules.
-   ======================================================================== */
+/* reset */
 
-/* ==========================================================================
-   CCCS 101: CORE DESIGN SYSTEM & STYLESHEET
-   Author: Tiffany Lyn O. Pandes, MSc.
-   ========================================================================== */
-
-/* 1. Universal Box-Sizing & Margin Reset */
-*, *::before, *::after {
+*,
+*::before,
+*::after {
     box-sizing: border-box;
     margin: 0;
     padding: 0;
 }
 
-/* 2. Global Document Typography & Colors */
+/* typography */
+
 body {
-    font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif;
+    font-family: var(--font-body);
     font-size: 1rem;
     line-height: 1.6;
-    color: #1e293b;
-    background-color: #f8fafc;
+    color: var(--color-text);
+    background-color: var(--color-page);
     min-height: 100vh;
     display: flex;
     flex-direction: column;
 }
 
-/* 3. Header & Navigation (Flexbox) */
-.site-header {
-    display: flex;
-    justify-content: space-between;
-    align-items: center;
-    padding: 1.25rem 2rem;
-    background-color: #ffffff;
-    border-bottom: 1px solid #e2e8f0;
+h1,
+h2,
+h3 {
+    font-family: var(--font-heading);
+    line-height: 1.2;
 }
 
-.logo a {
-    font-size: 1.25rem;
-    font-weight: 700;
-    color: #1e3a8a;
-    text-decoration: none;
-}
-
-.nav-links {
-    display: flex;
-    list-style: none;
-    gap: 1.5rem;
-}
-
-.nav-links a {
-    color: #475569;
-    text-decoration: none;
-    font-weight: 500;
-    transition: color 0.2s ease;
-}
-
-.nav-links a:hover,
-.nav-links a:focus {
-    color: #1e3a8a;
-}
-
-.nav-links a.active {
-    color: #1e3a8a;
-    border-bottom: 2px solid #1e3a8a;
-    padding-bottom: 0.25rem;
-}
-
-/* 4. Main Container & Layout */
-.container {
-    flex: 1;
-    max-width: 1100px;
-    margin: 0 auto;
-    padding: 2.5rem 1.5rem;
-    width: 100%;
-}
-
-.hero-section {
-    margin-bottom: 3rem;
-    text-align: center;
-}
-
-.hero-section h1 {
-    font-size: 2.25rem;
-    color: #0f172a;
-    margin-bottom: 0.75rem;
-}
-
-.subtitle {
-    font-size: 1.125rem;
-    color: #64748b;
-    margin-bottom: 1rem;
-    font-weight: 500;
-}
-
-/* 5. Flexbox Grid Cards */
-.cards-grid {
-    display: flex;
-    flex-wrap: wrap;
-    gap: 1.5rem;
-    justify-content: space-between;
-}
-
-.card {
-    flex: 1 1 calc(33.333% - 1.5rem);
-    background-color: #ffffff;
-    border: 1px solid #e2e8f0;
-    border-radius: 8px;
-    padding: 1.75rem;
-    display: flex;
-    flex-direction: column;
-    justify-content: space-between;
-    transition: transform 0.2s ease, box-shadow 0.2s ease;
-}
-
-.card:hover {
-    transform: translateY(-4px);
-    box-shadow: 0 10px 15px -3px rgba(0, 0, 0, 0.05);
-}
-
-.card h3 {
-    font-size: 1.25rem;
-    color: #1e3a8a;
-    margin-bottom: 0.75rem;
-}
-
-.card p {
-    color: #475569;
-    margin-bottom: 1.5rem;
-    font-size: 0.95rem;
-}
-
-.btn {
-    display: inline-block;
-    color: #1e3a8a;
-    text-decoration: none;
-    font-weight: 600;
-    font-size: 0.9rem;
-}
-
-.btn:hover {
-    text-decoration: underline;
-}
-
-/* 6. Section Headings and Project Page Sections (targets of the #anchor links on the home page) */
-.project-group {
-    margin-bottom: 2.5rem;
-}
-
-.section-title,
-.project-group > h2 {
-    font-size: 1.5rem;
-    color: #0f172a;
-    margin-bottom: 1rem;
-}
-
-/* Project cards have no bottom link, so keep their content at the top.
-   (.card uses space-between to pin the home page "Explore" links to the bottom,
-   which would push short text to the bottom of a stretched project card.) */
-.project-group .card {
-    justify-content: flex-start;
-}
-
-/* 7. Semantic Footer */
-.site-footer {
-    background-color: #0f172a;
-    color: #94a3b8;
-    text-align: center;
-    padding: 2rem 1.5rem;
-    font-size: 0.875rem;
-    margin-top: auto;
-}
-
-.site-footer p + p {
-    margin-top: 0.5rem;
-}
-
-/* 8. Mobile Viewport Media Query */
-@media (max-width: 768px) {
-    .site-header {
-        flex-direction: column;
-        gap: 1rem;
-    }
-
-    .nav-links {
-        flex-wrap: wrap;            /* links drop to a new row if you add more pages later */
-        justify-content: center;
-        gap: 1rem;
-    }
-
-    .card {
-        flex: 1 1 100%;
-    }
-}
-/* ========================================================================
-   CCCS 101: Introduction to Computing
-   Lesson      : Web E-Portfolio Development, Quality Assurance, and Project Defense
-   Section     : 6. Design Polish: CSS Custom Properties and Visual Consistency
-                 7. Accessibility Audit: Testing Against WCAG 2.2
-                 3. Curating Artifacts: Selection, Preparation, and the Artifact Card
-                 5. Domain Exploration Pages: Applied Fields, Emerging Technology, and Local Needs
-                 4. Writing Reflective Narratives
-                 6. Design Polish: CSS Custom Properties and Visual Consistency
-   File        : css/eportfolio-additions.css
-   Description : Every CSS block from the e-portfolio lesson, in section
-                 order (0, then 13 to 19). Load it after lab4-base.css. In
-                 your own site these rules go at the end of css/style.css.
-   ======================================================================== */
-
-/* 0. Design Tokens: name each color and size once, then reuse it with var() */
-
-
-/* Token example from the lesson: the logo color now comes from var(--color-primary) */
-.logo a {
-    font-size: 1.25rem;
-    font-weight: 700;
+a {
     color: var(--color-primary);
-    text-decoration: none;
 }
 
-/* Demo helper (not a lesson block): responsive images, as in section 9 of a finished
-   Lab 4 stylesheet. Without it the flowchart image would overflow its card. */
 img {
+    display: block;
     max-width: 100%;
     height: auto;
-    display: block;
 }
 
-/* 13. Skip Link: hidden above the page until a keyboard user presses Tab */
+/* accessibility */
+
 .skip-link {
     position: absolute;
-    top: -4rem;
+    top: -5rem;
     left: 1rem;
-    z-index: 10;
-    padding: 0.5rem 1rem;
+    z-index: 100;
+    padding: 0.75rem 1rem;
     background-color: var(--color-primary);
-    color: #ffffff;
+    color: var(--color-surface);
     border-radius: var(--radius);
     font-weight: 600;
 }
@@ -264,21 +77,279 @@ img {
     top: 1rem;
 }
 
-/* 14. Visible Keyboard Focus on every link, button, and scrollable table */
 a:focus-visible,
 button:focus-visible,
-.table-wrap:focus-visible {
+.table-wrap:focus-visible,
+pre:focus-visible {
     outline: 3px solid var(--color-focus);
-    outline-offset: 2px;
+    outline-offset: 4px;
 }
 
-/* 15. Artifact Cards: label line, figure, and caption */
+/* header and navigation */
+
+.site-header {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 2rem;
+    padding: 0.75rem 3%;
+    background-color: var(--color-primary-hover);
+    border-bottom: 2px solid var(--color-primary);
+}
+
+.logo a {
+    display: inline-block;
+    text-decoration: none;
+}
+
+.logo img {
+    width: 80px;
+    height: auto;
+}
+
+.main-nav {
+    min-width: 0;
+}
+
+.nav-links {
+    display: flex;
+    align-items: center;
+    flex-wrap: wrap;
+    list-style: none;
+    gap: 0.5rem;
+}
+
+.nav-links a {
+    display: inline-block;
+    padding: 0.6rem 1rem;
+    color: var(--color-surface);
+    font-size: 0.95rem;
+    font-weight: 500;
+    text-decoration: none;
+    border-radius: 999px;
+    transition: background-color 0.2s ease,
+                color 0.2s ease;
+}
+
+.nav-links a:hover,
+.nav-links a:focus {
+    background-color: var(--color-tint);
+    color: var(--color-primary-hover);
+}
+
+.nav-links a.active,
+.nav-links a.active:hover,
+.nav-links a.active:focus {
+    background-color: var(--color-surface);
+    color: var(--color-primary-hover);
+    font-weight: 700;
+}
+
+.site-header a:focus-visible,
+.site-footer a:focus-visible {
+    outline-color: var(--color-surface);
+}
+
+/* main layout */
+
+.container {
+    flex: 1;
+    width: 100%;
+    min-width: 0;
+    max-width: var(--container-width);
+    margin: 0 auto;
+    padding: 3rem 4%;
+}
+
+.hero-section {
+    margin-bottom: 3rem;
+    text-align: center;
+}
+
+.hero-section h1 {
+    font-size: clamp(2rem, 5vw, 3rem);
+    color: var(--color-dark);
+    margin-bottom: 0.75rem;
+}
+
+.subtitle {
+    font-size: 1.125rem;
+    color: var(--color-muted);
+    margin-bottom: 1rem;
+}
+
+/* homepage */
+
+.home-main {
+    display: flex;
+    align-items: center;
+    padding: 2.5rem 3%;
+}
+
+.home-hero {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    width: 100%;
+    gap: 3rem;
+    margin-bottom: 0;
+    padding: 0;
+    text-align: left;
+}
+
+.hero-content {
+    flex: 1;
+    min-width: 0;
+}
+
+.hero-visual {
+    flex: 1;
+    min-width: 0;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.hero-content h1 {
+    font-size: clamp(3rem, 6.5vw, 6.5rem);
+    line-height: 1.08;
+    margin-bottom: 1.5rem;
+    overflow-wrap: break-word;
+}
+
+.hero-content p {
+    color: var(--color-muted);
+    font-size: 1.125rem;
+    margin-bottom: 1.5rem;
+    text-align: justify;
+    line-height: 1.8;
+}
+
+.hero-content .eyebrow {
+    color: var(--color-primary);
+    font-size: 0.9rem;
+    font-weight: 700;
+    letter-spacing: 0.1em;
+    text-transform: uppercase;
+    text-align: left;
+    margin-bottom: 1rem;
+}
+
+.accent-text {
+    color: var(--color-primary);
+    font-style: italic;
+}
+
+.hero-visual img {
+    width: 100%;
+    max-width: 850px;
+    height: auto;
+    margin: 0 auto;
+}
+
+/* cards */
+
+.cards-grid {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 1.5rem;
+}
+
+.card {
+    flex: 1 1 calc(33.333% - 1rem);
+    min-width: 0;
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+    padding: 1.5rem;
+    background-color: var(--color-surface);
+    border: 1px solid var(--color-border);
+    border-radius: var(--radius);
+    transition: transform 0.2s ease,
+                box-shadow 0.2s ease;
+}
+
+.card:hover {
+    transform: translateY(-3px);
+    box-shadow: 0 6px 18px rgba(0, 0, 0, 0.06);
+}
+
+.card h3 {
+    color: var(--color-primary);
+    font-size: 1.35rem;
+    margin-bottom: 0.75rem;
+}
+
+.card p {
+    color: var(--color-muted);
+    font-size: 0.95rem;
+    margin-bottom: 1rem;
+}
+
+.card p:last-child {
+    margin-bottom: 0;
+}
+
+/* buttons */
+
+.btn {
+    display: inline-block;
+    align-self: flex-start;
+    color: var(--color-primary);
+    font-size: 0.9rem;
+    font-weight: 600;
+    text-decoration: none;
+}
+
+.btn:hover {
+    text-decoration: underline;
+}
+
+.btn-primary {
+    display: inline-block;
+    padding: 0.9rem 1.85rem;
+    background-color: var(--color-primary);
+    color: var(--color-surface);
+    border: 1px solid var(--color-primary);
+    border-radius: 999px;
+    font-family: inherit;
+    font-size: 1rem;
+    font-weight: 600;
+    text-decoration: none;
+    cursor: pointer;
+    transition: background-color 0.2s ease;
+}
+
+.btn-primary:hover {
+    background-color: var(--color-primary-hover);
+}
+
+/* sections */
+
+.project-group {
+    margin-bottom: 3rem;
+}
+
+.section-title,
+.project-group > h2 {
+    color: var(--color-dark);
+    font-size: 1.75rem;
+    margin-bottom: 1.25rem;
+}
+
+.project-group .card {
+    justify-content: flex-start;
+    flex-basis: calc(50% - 0.75rem);
+}
+
+/* academic artifacts */
+
 .artifact-meta,
 .card .artifact-meta {
-    margin-bottom: 0.75rem;
+    color: var(--color-primary);
     font-size: 0.85rem;
     font-weight: 600;
-    color: var(--color-primary);
+    margin-bottom: 0.75rem;
 }
 
 figure {
@@ -286,29 +357,26 @@ figure {
 }
 
 .card figure img {
-    margin-bottom: 0;
+    width: 100%;
+    border-radius: var(--radius);
 }
 
 figcaption {
-    margin-top: 0.5rem;
-    font-size: 0.85rem;
     color: var(--color-muted);
+    font-size: 0.85rem;
+    margin-top: 0.5rem;
 }
 
-/* 16. Pseudocode and Code Blocks */
-/* A flex item never shrinks below its content by default (min-width: auto).
-   Without this rule, a long line inside <pre> stretches the card past the phone screen. */
-.card {
-    min-width: 0;
-}
+/* code blocks */
 
 pre {
+    max-width: 100%;
+    overflow-x: auto;
     margin-bottom: 1rem;
     padding: 1rem;
     background-color: var(--color-dark);
-    color: #e2e8f0;
+    color: var(--color-surface);
     border-radius: var(--radius);
-    overflow-x: auto;
     font-size: 0.85rem;
     line-height: 1.5;
 }
@@ -317,9 +385,10 @@ code {
     font-family: Consolas, "Courier New", monospace;
 }
 
-/* 17. Accessible Data Table */
-/* The wrapper scrolls sideways on narrow screens, so the page itself never does */
+/* accessible tables */
+
 .table-wrap {
+    max-width: 100%;
     overflow-x: auto;
     margin: 1rem 0 1.5rem;
 }
@@ -331,9 +400,9 @@ table {
 }
 
 caption {
-    text-align: left;
-    font-weight: 700;
     color: var(--color-dark);
+    font-weight: 700;
+    text-align: left;
     padding-bottom: 0.5rem;
 }
 
@@ -350,7 +419,8 @@ thead th {
     color: var(--color-primary);
 }
 
-/* 18. Reflection Blocks and Side Lists */
+/* reflections */
+
 .reflection {
     background-color: var(--color-surface);
     border: 1px solid var(--color-border);
@@ -362,17 +432,326 @@ thead th {
 
 .reflection h3 {
     color: var(--color-primary);
-    margin-bottom: 0.5rem;
+    margin-bottom: 0.75rem;
 }
 
 .reflection p + p {
     margin-top: 0.75rem;
 }
 
-/* 19. Respect the "reduce motion" setting of the operating system */
+/* profile */
+
+.profile-layout {
+    display: flex;
+    align-items: center;
+    gap: 2.5rem;
+    margin-bottom: 3rem;
+}
+
+.profile-image {
+    flex: 0 1 300px;
+    min-width: 0;
+}
+
+.profile-image img {
+    width: 100%;
+    border-radius: var(--radius);
+}
+
+.profile-content {
+    flex: 1;
+    min-width: 0;
+}
+
+.profile-content h2 {
+    margin-bottom: 1rem;
+}
+
+.profile-content p {
+    margin-bottom: 1rem;
+}
+
+dl {
+    display: grid;
+    grid-template-columns: auto 1fr;
+    gap: 0.75rem 1.5rem;
+    margin-top: 1.5rem;
+}
+
+dt {
+    font-weight: 700;
+    color: var(--color-primary);
+}
+
+dd {
+    min-width: 0;
+    overflow-wrap: anywhere;
+}
+
+.skills-list {
+    padding-left: 1.25rem;
+}
+
+.skills-list li {
+    margin-bottom: 0.5rem;
+}
+
+/* sidebar */
+
+.sidebar {
+    padding: 1.5rem;
+    background-color: var(--color-tint);
+    border-radius: var(--radius);
+    margin-bottom: 2rem;
+    overflow-wrap: anywhere;
+}
+
+.sidebar h2 {
+    font-size: 1.5rem;
+    margin-bottom: 1rem;
+}
+
+.sidebar ul {
+    padding-left: 1.25rem;
+}
+
+.sidebar li {
+    margin-bottom: 0.75rem;
+}
+
+/* contact */
+
+.contact-layout {
+    display: flex;
+    align-items: flex-start;
+    gap: 2rem;
+}
+
+.contact-layout > section {
+    flex: 2;
+    min-width: 0;
+}
+
+.contact-layout > aside {
+    flex: 1;
+    min-width: 0;
+}
+
+form {
+    display: flex;
+    flex-direction: column;
+    gap: 1rem;
+    padding: 1.5rem;
+    background-color: var(--color-surface);
+    border: 1px solid var(--color-border);
+    border-radius: var(--radius);
+}
+
+.form-group {
+    display: flex;
+    flex-direction: column;
+    gap: 0.5rem;
+}
+
+label {
+    font-weight: 600;
+}
+
+input,
+textarea {
+    width: 100%;
+    min-width: 0;
+    padding: 0.75rem;
+    border: 1px solid var(--color-subtle);
+    border-radius: 6px;
+    background-color: var(--color-surface);
+    color: var(--color-text);
+    font: inherit;
+}
+
+input:focus,
+textarea:focus {
+    outline: 2px solid var(--color-focus);
+    outline-offset: 2px;
+}
+
+textarea {
+    min-height: 150px;
+    resize: vertical;
+}
+
+/* footer */
+
+.site-footer {
+    margin-top: auto;
+    padding: 1.5rem 3%;
+    background-color: var(--color-primary-hover);
+    color: var(--color-surface);
+    border-top: 2px solid var(--color-primary);
+    text-align: center;
+    font-size: 0.875rem;
+}
+
+.site-footer img {
+    width: 48px;
+    margin: 0 auto 1rem;
+}
+
+.site-footer p + p {
+    margin-top: 0.25rem;
+}
+
+.site-footer a {
+    color: var(--color-surface);
+}
+
+/* tablet layout */
+
+@media (max-width: 1024px) {
+    .site-header {
+        gap: 1rem;
+    }
+
+    .nav-links {
+        gap: 0.25rem;
+    }
+
+    .nav-links a {
+        padding: 0.6rem 0.75rem;
+    }
+
+    .home-hero {
+        gap: 2rem;
+    }
+
+    .hero-content h1 {
+        font-size: clamp(2.75rem, 5.5vw, 4rem);
+    }
+
+    .hero-content p {
+        font-size: 1rem;
+    }
+}
+
+/* mobile layout */
+
+@media (max-width: 768px) {
+    .site-header {
+        flex-direction: column;
+        gap: 1rem;
+        padding: 1rem;
+    }
+
+    .logo img {
+        width: 65px;
+    }
+
+    .nav-links {
+        justify-content: center;
+        gap: 0.25rem;
+    }
+
+    .nav-links a {
+        padding: 0.5rem 0.75rem;
+    }
+
+    .container {
+        padding: 2rem 1.25rem;
+    }
+
+    .home-hero,
+    .profile-layout,
+    .contact-layout {
+        flex-direction: column;
+    }
+
+    .home-hero {
+        gap: 2rem;
+        text-align: center;
+    }
+
+    .hero-content,
+    .hero-visual {
+        flex: none;
+        width: 100%;
+    }
+
+    .hero-content h1 {
+        font-size: clamp(2.25rem, 7vw, 3.5rem);
+    }
+
+    .hero-content p {
+        font-size: 1rem;
+        text-align: left;
+    }
+
+    .hero-content .eyebrow {
+        font-size: 0.8rem;
+        text-align: center;
+    }
+
+    .hero-visual img {
+        max-width: 450px;
+    }
+
+    .profile-image {
+        flex: none;
+        width: 100%;
+        max-width: 280px;
+    }
+
+    .profile-content,
+    .contact-layout > section,
+    .contact-layout > aside {
+        flex: none;
+        width: 100%;
+    }
+
+    .card,
+    .project-group .card {
+        flex: 1 1 100%;
+    }
+
+    dl {
+        grid-template-columns: 1fr;
+        gap: 0.25rem;
+    }
+
+    dd {
+        margin-bottom: 0.75rem;
+    }
+}
+
+/* small mobile layout */
+
+@media (max-width: 375px) {
+    .container {
+        padding: 1.5rem 1rem;
+    }
+
+    .nav-links a {
+        font-size: 0.85rem;
+        padding: 0.5rem 0.65rem;
+    }
+
+    .hero-content h1 {
+        font-size: 2.25rem;
+    }
+
+    .card,
+    .reflection,
+    .sidebar,
+    form {
+        padding: 1rem;
+    }
+}
+
+/* reduced motion */
+
 @media (prefers-reduced-motion: reduce) {
     .card,
-    .nav-links a {
+    .nav-links a,
+    .btn-primary {
         transition: none;
     }
 
