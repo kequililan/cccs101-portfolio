@@ -1,145 +1,245 @@
+
 <!DOCTYPE html>
 <html lang="en">
 <head>
     <meta charset="UTF-8">
-    
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>E-Portfolio Components | CCCS 101 Example</title>
+    <meta name="description" content="Personal learning reflections and digital citizenship commitments by Ken Ezekiel N. Quililan.">
+    <title>Reflections | Ken Ezekiel N. Quililan</title>
     <link rel="stylesheet" href="css/style.css">
 </head>
 <body>
+    <a class="skip-link" href="#main-content">Skip to main content</a>
 
-<a class="skip-link" href="#main-content">Skip to main content</a>
-
-<header class="site-header">
-    <div class="logo">
-        <a href="index.html">CCCS 101 Portfolio</a>
-    </div>
-
-<nav class="main-nav" aria-label="Main Navigation">
-    <ul class="nav-links">
-        <li><a href="index.html">Home</a></li>
-        <li><a href="about.html">About</a></li>
-        <li><a href="projects.html">Projects</a></li>
-        <li><a href="domains.html" class="active" aria-current="page">Domains</a></li>
-        <li><a href="reflections.html">Reflections</a></li>
-        <li><a href="contact.html">Contact</a></li>
-    </ul>
-</nav>
-
-</header>
-
-<main id="main-content" class="container">
-
-    <section class="hero-section">
-        <h1>E-Portfolio Components</h1>
-        <p class="subtitle">Every HTML and CSS example from the e-portfolio lesson on one page</p>
-    </section>
-
-    <section class="project-group">
-        <h2>Artifact Cards</h2>
-        <div class="cards-grid">
-
-<article class="card">
-    <h3>Payroll Computation Flowchart</h3>
-    <p class="artifact-meta">Laboratory Exercise 1 | Flowchart | Skills: sequence, input and output</p>
-    <figure>
-        <img src="assets/images/payroll-flowchart.webp" alt="Flowchart that starts, inputs hours and rate, computes gross pay as hours times rate, subtracts deductions to get net pay, displays net pay, and ends" width="800" height="450">
-        <figcaption>Payroll flowchart drawn with ISO symbols.</figcaption>
-    </figure>
-    <p><strong>What I did:</strong> I turned a part-time worker's payslip into a flowchart, using parallelograms for input and output and rectangles for the gross and net pay computations.</p>
-    <p><strong>What I learned:</strong> Computing net pay before gross pay gives a wrong answer, so the order of steps is part of the logic.</p>
-</article>
-
-<article class="card">
-    <h3>Morning Commute Algorithm</h3>
-    <p class="artifact-meta">Laboratory Exercise 1 | Pseudocode | Skills: selection, decomposition</p>
-    <pre><code>START
-INPUT minutesLeft, cash
-IF minutesLeft &lt; 15 AND cash &gt;= 40 THEN
-    DISPLAY "Ride a tricycle"
-ELSE IF cash &gt;= 15 THEN
-    DISPLAY "Ride a jeepney"
-ELSE
-    DISPLAY "Walk and leave earlier tomorrow"
-END IF
-END</code></pre>
-    <p><strong>What I did:</strong> I wrote pseudocode that chooses how I get to campus, based on the minutes left before class and the cash in my wallet.</p>
-    <p><strong>What I learned:</strong> The order of the conditions matters. If the jeepney check came first, the tricycle branch would never run.</p>
-</article>
-
-        </div>
-    </section>
-
-    <section class="project-group">
-        <h2>Reflection Block</h2>
-
-<article class="reflection">
-    <h3>The Farm Drone Case Study</h3>
-    <p class="artifact-meta">Laboratory Exercise 5 | Ethics case study</p>
-    <p><strong>What happened:</strong> My group analyzed a company whose crop-monitoring drones also filmed backyards and trained face recognition without consent. I mapped the stakeholders and matched each problem to the ACM Code of Ethics.</p>
-    <p><strong>So what:</strong> I first thought the drones were fine because they saved farmers money. The case showed me that a useful system can still cause harm when the people it records are never asked.</p>
-    <p><strong>Now what:</strong> Before I build any app that collects data, I will write down what data it needs, and leave out the rest.</p>
-</article>
-
-    </section>
-
-    <section class="project-group">
-        <h2>Domain Card and Accessible Table</h2>
-        <div class="cards-grid">
-
-<article class="card">
-    <h3>Disaster Risk Reduction: Flood Warnings</h3>
-    <p class="artifact-meta">Field 2 | Environmental computing</p>
-    <p><strong>What computing does:</strong> River level sensors and rain gauges send readings to a server, which compares them with alert thresholds and sends SMS warnings.</p>
-    <p><strong>Why it matters here:</strong> Towns in the Bicol River basin get earlier warnings, so families in low-lying areas can evacuate before the water rises.</p>
-</article>
-
+    <header class="site-header">
+        <div class="logo">
+            <a href="index.html">
+                <img src="assets/images/cherry-logo.png"
+                     alt="Ken's portfolio home">
+            </a>
         </div>
 
-<div class="table-wrap" tabindex="0" role="region" aria-labelledby="llm-table-caption">
-<table>
-    <caption id="llm-table-caption">One benefit and one risk of Large Language Models</caption>
-    <thead>
-        <tr>
-            <th scope="col">Aspect</th>
-            <th scope="col">Example</th>
-            <th scope="col">What a responsible user does</th>
-        </tr>
-    </thead>
-    <tbody>
-        <tr>
-            <th scope="row">Benefit</th>
-            <td>Explains a hard idea, such as Flexbox axes, in simpler words and with new examples until it makes sense.</td>
-            <td>Uses it as a tutor, then writes the code alone.</td>
-        </tr>
-        <tr>
-            <th scope="row">Risk</th>
-            <td>Hallucination: it can invent facts, sources, or code functions that do not exist.</td>
-            <td>Checks every claim against a trusted source before using it.</td>
-        </tr>
-    </tbody>
-</table>
-</div>
+        <nav class="main-nav" aria-label="Main Navigation">
+            <ul class="nav-links">
+                <li><a href="index.html">Home</a></li>
+                <li><a href="about.html">About</a></li>
+                <li><a href="projects.html">Projects</a></li>
+                <li><a href="domains.html">Domains</a></li>
+                <li><a href="reflections.html" class="active" aria-current="page">Reflections</a></li>
+                <li><a href="contact.html">Contact</a></li>
+            </ul>
+        </nav>
+    </header>
 
-    </section>
+    <main id="main-content" class="container reflections-main">
 
-<aside class="quick-facts">
-    <h2>Sources</h2>
-    <ul class="source-list">
-        <li><a href="https://www.pagasa.dost.gov.ph/" target="_blank" rel="noopener noreferrer">PAGASA: weather and flood information</a></li>
-        <li><a href="https://doh.gov.ph/" target="_blank" rel="noopener noreferrer">Department of Health</a></li>
-        <li><a href="https://privacy.gov.ph/" target="_blank" rel="noopener noreferrer">National Privacy Commission</a></li>
-        <li><cite>Applied Computing Domains, Emerging Technologies, and Professional Ethics</cite>, CCCS 101 lesson</li>
-    </ul>
-</aside>
+        <section class="hero-section reflections-intro">
+            <div class="reflections-intro-content">
+                <p class="eyebrow">My Reflections</p>
 
-</main>
+                <h1>
+                    Learning today.<br>
+                    <span class="accent-text">Growing tomorrow.</span>
+                </h1>
 
-<footer class="site-footer">
-    <p>&copy; 2026 Student Name | Camarines Sur Polytechnic Colleges, Nabua, Camarines Sur.</p>
-    <p>Built with Semantic HTML5 and Vanilla CSS. Validated via W3C Standards.</p>
-</footer>
+                <p class="subtitle">
+                    Looking back on my experiences, recognizing my progress,
+                    and understanding the responsibilities that come with
+                    being a Computer Science student in an increasingly
+                    digital world.
+                </p>
+            </div>
+
+            <aside class="artifact-index reflection-process"
+                   aria-labelledby="process-heading">
+
+                <h2 id="process-heading">The Reflection Process</h2>
+
+                <div class="process-step">
+                    <h3>What?</h3>
+                    <p>Recognize the experience.</p>
+                </div>
+
+                <div class="process-step">
+                    <h3>So What?</h3>
+                    <p>Understand its significance.</p>
+                </div>
+
+                <div class="process-step">
+                    <h3>Now What?</h3>
+                    <p>Turn learning into action.</p>
+                </div>
+            </aside>
+        </section>
+
+        <div class="reflections-grid">
+
+            <section id="digital-citizenship"
+                     class="reflection-section">
+
+                <h2>Digital Citizenship</h2>
+
+                <article class="reflection">
+                    <p class="eyebrow">Responsibility and Ethics</p>
+
+                    <h3>Responsible Use of Artificial Intelligence</h3>
+
+                    <div class="reflection-stage">
+                        <h4>What?</h4>
+
+                        <p>
+                            I use artificial intelligence whenever I
+                            encounter programming concepts that are
+                            difficult for me to understand. I also use
+                            it when reviewing for examinations and
+                            developing this web portfolio. Whenever I
+                            struggle to understand the code, I ask AI
+                            to explain it further.
+                        </p>
+                    </div>
+
+                    <div class="reflection-stage">
+                        <h4>So What?</h4>
+
+                        <p>
+                            I recognize that AI has limitations and
+                            does not always provide correct answers.
+                            This is why I find it important to study
+                            and test the code it provides rather than
+                            simply copying it. Understanding the code
+                            matters more than just getting the correct
+                            output.
+                        </p>
+                    </div>
+
+                    <div class="reflection-stage">
+                        <h4>Now What?</h4>
+
+                        <p>
+                            I will continue using AI responsibly as a
+                            tool to support my learning. I will verify
+                            its explanations, practice programming
+                            independently, and work on improving my
+                            own problem-solving skills.
+                        </p>
+                    </div>
+                </article>
+            </section>
+
+            <section id="growth" class="reflection-section">
+                <h2>Personal Growth</h2>
+
+                <article class="reflection">
+                    <p class="eyebrow">Learning and Development</p>
+
+                    <h3>Finding My Own Path</h3>
+
+                    <div class="reflection-stage">
+                        <h4>What?</h4>
+
+                        <p>
+                            Entering this program, I felt afraid
+                            because I had little exposure to coding
+                            or programming. I questioned myself
+                            and wondered if I could really do it.
+                            Despite my doubts, I decided to start
+                            with the basics and give myself a
+                            chance to learn.
+                        </p>
+                    </div>
+
+                    <div class="reflection-stage">
+                        <h4>So What?</h4>
+
+                        <p>
+                            I find both Python and HTML quite challenging,
+                            although HTML is not entirely new to me
+                            because I was introduced to it during senior
+                            high school. In Python, I struggle with
+                            developing programming logic. I believe in
+                            the saying,
+                            <q>The day you plant the seed is not the
+                            day you eat the fruit.</q>
+                            Learning takes time and patience.
+                        </p>
+                    </div>
+
+                    <div class="reflection-stage">
+                        <h4>Now What?</h4>
+
+                        <p>
+                            That is why every day is a new opportunity
+                            for me to learn. I will practice coding
+                            regularly and try to solve problems
+                            independently. Step by step, I hope to
+                            become more confident and find my place
+                            in Computer Science.
+                        </p>
+                    </div>
+                </article>
+            </section>
+
+        </div>
+
+        <aside class="sidebar citizenship-commitments"
+               aria-labelledby="commitments-heading">
+
+            <p class="eyebrow">Moving Forward</p>
+
+            <h2 id="commitments-heading">
+                My Digital Citizenship Commitments
+            </h2>
+
+            <ul class="commitments-grid">
+
+                <li class="commitment-item">
+                    <h3>Responsible AI Use</h3>
+
+                    <p>
+                        I will use artificial intelligence as a learning
+                        tool, test the code it suggests, and make sure
+                        I understand it before using it.
+                    </p>
+                </li>
+
+                <li class="commitment-item">
+                    <h3>Information Verification</h3>
+
+                    <p>
+                        I will check the credibility of sources and
+                        verify information before believing or
+                        sharing it online.
+                    </p>
+                </li>
+
+                <li class="commitment-item">
+                    <h3>Data Privacy</h3>
+
+                    <p>
+                        I will protect my personal information and
+                        avoid sharing other people's private
+                        information without their permission.
+                    </p>
+                </li>
+
+                <li class="commitment-item">
+                    <h3>Digital Respect</h3>
+
+                    <p>
+                        I will communicate respectfully online,
+                        avoid harmful comments, and respect
+                        different opinions.
+                    </p>
+                </li>
+
+            </ul>
+        </aside>
+
+    </main>
+
+    <footer class="site-footer">
+        <p>&copy; 2026 Ken Ezekiel N. Quililan</p>
+        <p>BSCS 1-A | CCCS 101 Introduction to Computing</p>
+    </footer>
 </body>
 </html>
-
