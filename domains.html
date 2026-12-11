@@ -1,145 +1,426 @@
+
 <!DOCTYPE html>
 <html lang="en">
 <head>
     <meta charset="UTF-8">
-    
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>E-Portfolio Components | CCCS 101 Example</title>
+    <meta name="description" content="Applications of computing in sports, healthcare, agriculture, and local communities.">
+    <title>Domains | Ken Ezekiel N. Quililan</title>
     <link rel="stylesheet" href="css/style.css">
 </head>
 <body>
+    <a class="skip-link" href="#main-content">Skip to main content</a>
 
-<a class="skip-link" href="#main-content">Skip to main content</a>
-
-<header class="site-header">
-    <div class="logo">
-        <a href="index.html">CCCS 101 Portfolio</a>
-    </div>
-
-<nav class="main-nav" aria-label="Main Navigation">
-    <ul class="nav-links">
-        <li><a href="index.html">Home</a></li>
-        <li><a href="about.html">About</a></li>
-        <li><a href="projects.html">Projects</a></li>
-        <li><a href="domains.html" class="active" aria-current="page">Domains</a></li>
-        <li><a href="reflections.html">Reflections</a></li>
-        <li><a href="contact.html">Contact</a></li>
-    </ul>
-</nav>
-
-</header>
-
-<main id="main-content" class="container">
-
-    <section class="hero-section">
-        <h1>E-Portfolio Components</h1>
-        <p class="subtitle">Every HTML and CSS example from the e-portfolio lesson on one page</p>
-    </section>
-
-    <section class="project-group">
-        <h2>Artifact Cards</h2>
-        <div class="cards-grid">
-
-<article class="card">
-    <h3>Payroll Computation Flowchart</h3>
-    <p class="artifact-meta">Laboratory Exercise 1 | Flowchart | Skills: sequence, input and output</p>
-    <figure>
-        <img src="assets/images/payroll-flowchart.webp" alt="Flowchart that starts, inputs hours and rate, computes gross pay as hours times rate, subtracts deductions to get net pay, displays net pay, and ends" width="800" height="450">
-        <figcaption>Payroll flowchart drawn with ISO symbols.</figcaption>
-    </figure>
-    <p><strong>What I did:</strong> I turned a part-time worker's payslip into a flowchart, using parallelograms for input and output and rectangles for the gross and net pay computations.</p>
-    <p><strong>What I learned:</strong> Computing net pay before gross pay gives a wrong answer, so the order of steps is part of the logic.</p>
-</article>
-
-<article class="card">
-    <h3>Morning Commute Algorithm</h3>
-    <p class="artifact-meta">Laboratory Exercise 1 | Pseudocode | Skills: selection, decomposition</p>
-    <pre><code>START
-INPUT minutesLeft, cash
-IF minutesLeft &lt; 15 AND cash &gt;= 40 THEN
-    DISPLAY "Ride a tricycle"
-ELSE IF cash &gt;= 15 THEN
-    DISPLAY "Ride a jeepney"
-ELSE
-    DISPLAY "Walk and leave earlier tomorrow"
-END IF
-END</code></pre>
-    <p><strong>What I did:</strong> I wrote pseudocode that chooses how I get to campus, based on the minutes left before class and the cash in my wallet.</p>
-    <p><strong>What I learned:</strong> The order of the conditions matters. If the jeepney check came first, the tricycle branch would never run.</p>
-</article>
-
-        </div>
-    </section>
-
-    <section class="project-group">
-        <h2>Reflection Block</h2>
-
-<article class="reflection">
-    <h3>The Farm Drone Case Study</h3>
-    <p class="artifact-meta">Laboratory Exercise 5 | Ethics case study</p>
-    <p><strong>What happened:</strong> My group analyzed a company whose crop-monitoring drones also filmed backyards and trained face recognition without consent. I mapped the stakeholders and matched each problem to the ACM Code of Ethics.</p>
-    <p><strong>So what:</strong> I first thought the drones were fine because they saved farmers money. The case showed me that a useful system can still cause harm when the people it records are never asked.</p>
-    <p><strong>Now what:</strong> Before I build any app that collects data, I will write down what data it needs, and leave out the rest.</p>
-</article>
-
-    </section>
-
-    <section class="project-group">
-        <h2>Domain Card and Accessible Table</h2>
-        <div class="cards-grid">
-
-<article class="card">
-    <h3>Disaster Risk Reduction: Flood Warnings</h3>
-    <p class="artifact-meta">Field 2 | Environmental computing</p>
-    <p><strong>What computing does:</strong> River level sensors and rain gauges send readings to a server, which compares them with alert thresholds and sends SMS warnings.</p>
-    <p><strong>Why it matters here:</strong> Towns in the Bicol River basin get earlier warnings, so families in low-lying areas can evacuate before the water rises.</p>
-</article>
-
+    <header class="site-header">
+        <div class="logo">
+            <a href="index.html">
+                <img src="assets/images/cherry-logo.png"
+                     alt="Ken's portfolio home">
+            </a>
         </div>
 
-<div class="table-wrap" tabindex="0" role="region" aria-labelledby="llm-table-caption">
-<table>
-    <caption id="llm-table-caption">One benefit and one risk of Large Language Models</caption>
-    <thead>
-        <tr>
-            <th scope="col">Aspect</th>
-            <th scope="col">Example</th>
-            <th scope="col">What a responsible user does</th>
-        </tr>
-    </thead>
-    <tbody>
-        <tr>
-            <th scope="row">Benefit</th>
-            <td>Explains a hard idea, such as Flexbox axes, in simpler words and with new examples until it makes sense.</td>
-            <td>Uses it as a tutor, then writes the code alone.</td>
-        </tr>
-        <tr>
-            <th scope="row">Risk</th>
-            <td>Hallucination: it can invent facts, sources, or code functions that do not exist.</td>
-            <td>Checks every claim against a trusted source before using it.</td>
-        </tr>
-    </tbody>
-</table>
-</div>
+        <nav class="main-nav" aria-label="Main Navigation">
+            <ul class="nav-links">
+                <li><a href="index.html">Home</a></li>
+                <li><a href="about.html">About</a></li>
+                <li><a href="projects.html">Projects</a></li>
+                <li><a href="domains.html" class="active" aria-current="page">Domains</a></li>
+                <li><a href="reflections.html">Reflections</a></li>
+                <li><a href="contact.html">Contact</a></li>
+            </ul>
+        </nav>
+    </header>
 
-    </section>
+    <main id="main-content" class="container domains-main">
 
-<aside class="quick-facts">
-    <h2>Sources</h2>
-    <ul class="source-list">
-        <li><a href="https://www.pagasa.dost.gov.ph/" target="_blank" rel="noopener noreferrer">PAGASA: weather and flood information</a></li>
-        <li><a href="https://doh.gov.ph/" target="_blank" rel="noopener noreferrer">Department of Health</a></li>
-        <li><a href="https://privacy.gov.ph/" target="_blank" rel="noopener noreferrer">National Privacy Commission</a></li>
-        <li><cite>Applied Computing Domains, Emerging Technologies, and Professional Ethics</cite>, CCCS 101 lesson</li>
-    </ul>
-</aside>
+        <section class="hero-section domains-intro">
+            <div class="domains-intro-content">
+                <p class="eyebrow">Computing Domains</p>
 
-</main>
+                <h1>
+                    Technology meets<br>
+                    <span class="accent-text">everyday life.</span>
+                </h1>
 
-<footer class="site-footer">
-    <p>&copy; 2026 Student Name | Camarines Sur Polytechnic Colleges, Nabua, Camarines Sur.</p>
-    <p>Built with Semantic HTML5 and Vanilla CSS. Validated via W3C Standards.</p>
-</footer>
+                <p class="subtitle">
+                    Computing extends far beyond programming and computer
+                    screens. From improving athletic performance and
+                    supporting healthcare professionals to helping farmers
+                    and addressing community concerns, technology has
+                    become an important part of everyday life.
+                </p>
+            </div>
+
+            <aside class="artifact-index" aria-labelledby="domains-index-heading">
+                <h2 id="domains-index-heading">Beyond the Classroom</h2>
+
+                <nav aria-label="Computing domains">
+                    <ul class="artifact-links">
+                        <li>
+                            <a href="#applied-fields">
+                                <div>
+                                    <strong>Applied Computing</strong>
+                                    <span>Sports and Healthcare</span>
+                                </div>
+                                <span class="index-arrow" aria-hidden="true">&darr;</span>
+                            </a>
+                        </li>
+
+                        <li>
+                            <a href="#emerging-tech">
+                                <div>
+                                    <strong>Emerging Technology</strong>
+                                    <span>Artificial Intelligence in Agriculture</span>
+                                </div>
+                                <span class="index-arrow" aria-hidden="true">&darr;</span>
+                            </a>
+                        </li>
+
+                        <li>
+                            <a href="#local-needs">
+                                <div>
+                                    <strong>Local Community Needs</strong>
+                                    <span>Waste Collection Management</span>
+                                </div>
+                                <span class="index-arrow" aria-hidden="true">&darr;</span>
+                            </a>
+                        </li>
+                    </ul>
+                </nav>
+            </aside>
+        </section>
+
+        <section id="applied-fields" class="domain-section">
+            <h2>Applied Computing Fields</h2>
+
+            <p class="group-description">
+                Exploring how computing helps solve problems and improve
+                existing practices in different professional fields.
+            </p>
+
+            <div class="domain-grid">
+
+                <article class="domain-card">
+                    <p class="eyebrow">Sports</p>
+
+                    <h3>Performance Analysis</h3>
+
+                    <h4>What computing does</h4>
+
+                    <p>
+                        Computing allows coaches and sports analysts to
+                        record player statistics, review match footage,
+                        and evaluate athletic performance. In volleyball,
+                        software can organize information about successful
+                        attacks, serves, blocks, and errors. Video challenge
+                        systems also assist officials in reviewing
+                        disputed plays during competitions.
+                    </p>
+
+                    <h4>Why it matters here</h4>
+
+                    <p>
+                        These technologies could help school and local
+                        volleyball teams understand their strengths and
+                        weaknesses. Coaches can use recorded statistics
+                        to improve training sessions, while video analysis
+                        allows players to recognize mistakes and develop
+                        better strategies.
+                    </p>
+
+                    <p class="domain-source">
+                        Related sources:
+                        <a href="#source-sports-data">FIVB Data Collection</a>
+                        and
+                        <a href="#source-sports-video">FIVB Video Technology</a>.
+                    </p>
+                </article>
+
+                <article class="domain-card">
+                    <p class="eyebrow">Healthcare</p>
+
+                    <h3>Digital Patient Monitoring</h3>
+
+                    <h4>What computing does</h4>
+
+                    <p>
+                        Digital patient monitoring equipment collects
+                        and processes information about a patient's
+                        condition. Devices such as pulse oximeters
+                        estimate blood oxygen saturation and pulse rate,
+                        while other monitoring equipment measures
+                        blood pressure and additional vital signs.
+                        These readings can be displayed on digital screens.
+                    </p>
+
+                    <h4>Why it matters here</h4>
+
+                    <p>
+                        In hospitals and local healthcare facilities,
+                        digital monitoring supports healthcare workers
+                        in observing changes in a patient's condition.
+                        It provides useful information for clinical
+                        decisions, although readings must still be
+                        interpreted by qualified healthcare professionals.
+                    </p>
+
+                    <p class="domain-source">
+                        Related source:
+                        <a href="#source-healthcare">FDA Pulse Oximeters</a>.
+                    </p>
+                </article>
+
+            </div>
+        </section>
+
+        <section id="emerging-tech" class="domain-section">
+            <h2>Emerging Technology</h2>
+
+            <p class="group-description">
+                Discovering how artificial intelligence is creating
+                new possibilities in agriculture.
+            </p>
+
+            <article class="domain-card">
+                <p class="eyebrow">Artificial Intelligence in Agriculture</p>
+
+                <h3>AI-Powered Crop Disease Detection</h3>
+
+                <p>
+                    AI-powered crop disease detection uses image recognition
+                    to identify possible signs of disease in plants.
+                    Farmers can take photographs of affected leaves using
+                    a smartphone and submit them to an application for
+                    analysis. The AI model examines visual patterns and
+                    compares them with patterns learned from training images.
+                    Although this technology can support earlier detection,
+                    its predictions may be inaccurate and should be
+                    checked with agricultural experts before treatment.
+                </p>
+
+                <div class="table-wrap"
+                     tabindex="0"
+                     role="region"
+                     aria-labelledby="crop-detection-caption">
+
+                    <table class="technology-table">
+                        <caption id="crop-detection-caption">
+                            Benefits and risks of AI-powered crop disease detection
+                        </caption>
+
+                        <thead>
+                            <tr>
+                                <th scope="col">Aspect</th>
+                                <th scope="col">Benefit</th>
+                                <th scope="col">Risk</th>
+                            </tr>
+                        </thead>
+
+                        <tbody>
+                            <tr>
+                                <th scope="row">Disease Detection</th>
+                                <td>
+                                    Supports earlier identification
+                                    of possible plant diseases.
+                                </td>
+                                <td>
+                                    Incorrect predictions may result
+                                    in unsuitable treatment.
+                                </td>
+                            </tr>
+
+                            <tr>
+                                <th scope="row">Accessibility</th>
+                                <td>
+                                    Allows farmers to perform an initial
+                                    assessment using a smartphone.
+                                </td>
+                                <td>
+                                    Limited device access or internet
+                                    connectivity may affect some users.
+                                </td>
+                            </tr>
+
+                            <tr>
+                                <th scope="row">Farm Management</th>
+                                <td>
+                                    Supports more informed decisions
+                                    about crop health and treatment.
+                                </td>
+                                <td>
+                                    Overdependence on AI may discourage
+                                    consultation with agricultural experts.
+                                </td>
+                            </tr>
+                        </tbody>
+                    </table>
+                </div>
+
+                <p class="domain-source">
+                    Related source:
+                    <a href="#source-agriculture">Research on Image-Based Plant Disease Detection</a>.
+                </p>
+            </article>
+        </section>
+
+        <section id="local-needs" class="domain-section">
+            <h2>Local Community Needs</h2>
+
+            <p class="group-description">
+                Exploring how a practical computing solution could
+                contribute to a cleaner and more organized community.
+            </p>
+
+            <article class="domain-card">
+                <p class="eyebrow">Libmanan, Camarines Sur</p>
+
+                <h3>Digital Waste Collection Management</h3>
+
+                <div class="community-grid">
+
+                    <section class="community-item">
+                        <h4>The need</h4>
+
+                        <p>
+                            Residents need reliable information about
+                            garbage collection schedules, waste segregation,
+                            and changes to collection arrangements.
+                            Making this information easier to access could
+                            help households prepare their waste properly
+                            before collection.
+                        </p>
+                    </section>
+
+                    <section class="community-item">
+                        <h4>Who is affected</h4>
+
+                        <p>
+                            Residents, waste collectors, barangay officials,
+                            and municipal personnel are involved in
+                            maintaining proper waste collection.
+                            An organized communication system could
+                            support coordination among these groups.
+                        </p>
+                    </section>
+
+                    <section class="community-item">
+                        <h4>A computing solution</h4>
+
+                        <p>
+                            A mobile-friendly website could display
+                            collection schedules for different barangays,
+                            announce schedule changes, provide waste
+                            segregation guidelines, and allow residents
+                            to report missed collections. Municipal or
+                            barangay personnel could manage the published
+                            information through an administrative system.
+                        </p>
+                    </section>
+
+                    <section class="community-item">
+                        <h4>A risk to manage</h4>
+
+                        <p>
+                            Outdated schedules could cause confusion,
+                            while residents without internet access
+                            might miss important announcements.
+                            The system would need regular updates,
+                            protection of personal information, and
+                            alternative communication methods such
+                            as barangay notice boards.
+                        </p>
+                    </section>
+
+                </div>
+
+                <p class="domain-source">
+                    Related source:
+                    <a href="#source-waste">Republic Act No. 9003</a>.
+                </p>
+            </article>
+        </section>
+
+        <aside class="sidebar domain-sources"
+               aria-labelledby="sources-heading">
+
+            <h2 id="sources-heading">Sources and References</h2>
+
+            <p>
+                The following resources provide additional information
+                about the computing applications and community concerns
+                discussed on this page.
+            </p>
+
+            <ul class="sources-list">
+                <li id="source-sports-data">
+                    <a href="https://www.fivb.com/volleyball-world-and-fivb-join-forces-with-volleystation-to-revolutionize-volleyball-data-collection-and-competition-management/"
+                       target="_blank"
+                       rel="noopener noreferrer">
+                        FIVB — Volleyball Data Collection and Competition Management
+                    </a>
+                    <p>
+                        An example of software-based data collection
+                        and competition management in volleyball.
+                    </p>
+                </li>
+
+                <li id="source-sports-video">
+                    <a href="https://www.fivb.com/the-legacy-of-innovation-a-revolution-in-volleyball-during-president-gracas-mandate/"
+                       target="_blank"
+                       rel="noopener noreferrer">
+                        FIVB — The Legacy of Innovation in Volleyball
+                    </a>
+                    <p>
+                        Information about technological developments
+                        and video challenge systems in volleyball.
+                    </p>
+                </li>
+
+                <li id="source-healthcare">
+                    <a href="https://www.fda.gov/medical-devices/products-and-medical-procedures/pulse-oximeters"
+                       target="_blank"
+                       rel="noopener noreferrer">
+                        U.S. Food and Drug Administration — Pulse Oximeters
+                    </a>
+                    <p>
+                        An explanation of pulse oximeters, their
+                        applications, and their limitations.
+                    </p>
+                </li>
+
+                <li id="source-agriculture">
+                    <a href="https://www.frontiersin.org/journals/plant-science/articles/10.3389/fpls.2016.01419/full"
+                       target="_blank"
+                       rel="noopener noreferrer">
+                        Mohanty, Hughes, and Salath&eacute; (2016) —
+                        <cite>Using Deep Learning for Image-Based Plant Disease Detection</cite>
+                    </a>
+                    <p>
+                        Research exploring the use of deep learning
+                        and plant images for disease identification.
+                    </p>
+                </li>
+
+                <li id="source-waste">
+                    <a href="https://lawphil.net/statutes/repacts/ra2001/ra_9003_2001.html"
+                       target="_blank"
+                       rel="noopener noreferrer">
+                        Republic Act No. 9003 —
+                        <cite>Ecological Solid Waste Management Act of 2000</cite>
+                    </a>
+                    <p>
+                        Philippine legislation covering proper waste
+                        management, segregation, and collection.
+                    </p>
+                </li>
+            </ul>
+        </aside>
+
+    </main>
+
+    <footer class="site-footer">
+        <p>&copy; 2026 Ken Ezekiel N. Quililan</p>
+        <p>BSCS 1-A | CCCS 101 Introduction to Computing</p>
+    </footer>
 </body>
 </html>
-

@@ -347,6 +347,13 @@ pre:focus-visible {
     flex-basis: calc(50% - 0.75rem);
 }
 
+.group-description {
+    color: var(--color-muted);
+    font-size: 1.125rem;
+    line-height: 1.8;
+    margin-bottom: 2rem;
+}
+
 /* academic artifacts */
 
 .artifact-meta,
@@ -394,6 +401,7 @@ code {
 
 .table-wrap {
     max-width: 100%;
+    min-width: 0;
     overflow-x: auto;
     margin: 1rem 0 1.5rem;
 }
@@ -523,7 +531,9 @@ dd {
 
 /* about page */
 
-.about-main {
+.about-main,
+.projects-main,
+.domains-main {
     padding: 3rem 3%;
 }
 
@@ -639,13 +649,10 @@ dd {
     margin-bottom: 1rem;
 }
 
-/* projects page */
+/* shared page introductions */
 
-.projects-main {
-    padding: 3rem 3%;
-}
-
-.projects-intro {
+.projects-intro,
+.domains-intro {
     display: flex;
     align-items: center;
     justify-content: space-between;
@@ -656,24 +663,28 @@ dd {
     border-bottom: 1px solid var(--color-border);
 }
 
-.projects-intro-content {
+.projects-intro-content,
+.domains-intro-content {
     flex: 60;
     min-width: 0;
 }
 
-.projects-intro .eyebrow {
+.projects-intro .eyebrow,
+.domains-intro .eyebrow {
     font-size: 1rem;
     margin-bottom: 1rem;
 }
 
-.projects-intro h1 {
+.projects-intro h1,
+.domains-intro h1 {
     font-size: clamp(3rem, 6vw, 6rem);
     line-height: 1.1;
     margin-bottom: 1.5rem;
     overflow-wrap: break-word;
 }
 
-.projects-intro .subtitle {
+.projects-intro .subtitle,
+.domains-intro .subtitle {
     max-width: 1000px;
     font-size: 1.25rem;
     line-height: 1.8;
@@ -681,7 +692,7 @@ dd {
     margin-bottom: 0;
 }
 
-/* artifact index */
+/* category navigation */
 
 .artifact-index {
     flex: 40;
@@ -749,6 +760,11 @@ dd {
                 color 0.2s ease;
 }
 
+.artifact-links a > div {
+    min-width: 0;
+    overflow-wrap: break-word;
+}
+
 .artifact-links a:hover,
 .artifact-links a:focus-visible {
     background-color: var(--color-tint);
@@ -772,24 +788,20 @@ dd {
     flex-shrink: 0;
 }
 
-/* artifact gallery */
+/* projects page */
 
-.projects-main .project-group {
+.projects-main .project-group,
+.domain-section {
     margin-bottom: 4rem;
     scroll-margin-top: 2rem;
 }
 
-.projects-main .project-group > h2 {
+.projects-main .project-group > h2,
+.domain-section > h2,
+.domain-sources h2 {
     color: var(--color-primary);
     font-size: clamp(2rem, 3.5vw, 3rem);
     margin-bottom: 1rem;
-}
-
-.group-description {
-    color: var(--color-muted);
-    font-size: 1.125rem;
-    line-height: 1.8;
-    margin-bottom: 2rem;
 }
 
 .projects-main .cards-grid {
@@ -860,14 +872,157 @@ dd {
     line-height: 1.7;
 }
 
-.projects-main .card p:last-child {
-    margin-bottom: 0;
-}
-
 .artifact-note {
     color: var(--color-muted);
     font-size: 0.9rem;
     margin-top: 1rem;
+}
+
+/* domains page */
+
+.domain-grid {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 2rem;
+}
+
+.domain-card {
+    min-width: 0;
+    background-color: transparent;
+    border: 3px solid var(--color-border);
+    border-radius: var(--radius);
+    padding: 2.5rem;
+}
+
+.domain-card h3 {
+    color: var(--color-primary);
+    font-size: clamp(1.75rem, 3vw, 2.5rem);
+    margin-bottom: 1.5rem;
+    overflow-wrap: break-word;
+}
+
+.domain-card h4 {
+    color: var(--color-dark);
+    font-size: 1.25rem;
+    margin-bottom: 0.75rem;
+}
+
+.domain-card p,
+.domain-sources p {
+    color: var(--color-muted);
+    font-size: 1.125rem;
+    line-height: 1.8;
+    text-align: justify;
+    margin-bottom: 1.5rem;
+}
+
+.domain-card .eyebrow {
+    color: var(--color-primary);
+    font-size: 0.95rem;
+    text-align: left;
+    margin-bottom: 0.75rem;
+}
+
+.domain-card p:last-child {
+    margin-bottom: 0;
+}
+
+.domain-card .domain-source {
+    font-size: 0.95rem;
+    margin-top: 1.5rem;
+    text-align: left;
+    overflow-wrap: anywhere;
+}
+
+/* emerging technology table */
+
+.technology-table {
+    min-width: 620px;
+    font-size: 1.125rem;
+    line-height: 1.7;
+}
+
+.technology-table caption {
+    font-size: 1.125rem;
+    padding-bottom: 1rem;
+}
+
+.technology-table th,
+.technology-table td {
+    padding: 1.25rem;
+}
+
+.technology-table thead th {
+    background-color: var(--color-primary-hover);
+    color: var(--color-surface);
+}
+
+.technology-table tbody th {
+    color: var(--color-primary);
+}
+
+.technology-table tbody tr:nth-child(even) {
+    background-color: var(--color-tint);
+}
+
+/* local community needs */
+
+.community-grid {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 1.5rem;
+}
+
+.community-item {
+    min-width: 0;
+    padding: 1.75rem;
+    background-color: var(--color-tint);
+    border-radius: var(--radius);
+}
+
+.community-item h4 {
+    color: var(--color-primary);
+    font-family: var(--font-heading);
+    font-size: 1.5rem;
+    margin-bottom: 1rem;
+}
+
+/* research sources */
+
+.domain-sources {
+    padding: 2.5rem;
+    border-left: 4px solid var(--color-primary);
+    margin-bottom: 1rem;
+}
+
+.domain-sources .sources-list {
+    padding-left: 1.5rem;
+}
+
+.sources-list li {
+    margin-bottom: 1.5rem;
+    scroll-margin-top: 2rem;
+}
+
+.sources-list li::marker {
+    color: var(--color-primary);
+}
+
+.sources-list a {
+    font-size: 1.125rem;
+    font-weight: 600;
+    line-height: 1.6;
+    overflow-wrap: anywhere;
+}
+
+.sources-list p {
+    margin-top: 0.5rem;
+    margin-bottom: 0;
+    font-size: 1rem;
+}
+
+.sources-list li:last-child {
+    margin-bottom: 0;
 }
 
 /* contact */
@@ -973,7 +1128,8 @@ textarea {
 
     .home-hero,
     .about-intro,
-    .projects-intro {
+    .projects-intro,
+    .domains-intro {
         gap: 2rem;
     }
 
@@ -986,7 +1142,8 @@ textarea {
     }
 
     .about-intro h1,
-    .projects-intro h1 {
+    .projects-intro h1,
+    .domains-intro h1 {
         font-size: clamp(2.75rem, 5.5vw, 4.5rem);
     }
 
@@ -996,7 +1153,9 @@ textarea {
 
     .personal-details,
     .about-skills,
-    .about-life {
+    .about-life,
+    .domain-card,
+    .domain-sources {
         padding: 1.75rem;
     }
 
@@ -1010,11 +1169,13 @@ textarea {
     }
 
     .projects-main .card,
-    .artifact-index {
+    .artifact-index,
+    .community-item {
         padding: 1.5rem;
     }
 
-    .projects-main .card p {
+    .projects-main .card p,
+    .domain-card p {
         font-size: 1rem;
     }
 
@@ -1061,7 +1222,8 @@ textarea {
     .profile-layout,
     .contact-layout,
     .about-details,
-    .projects-intro {
+    .projects-intro,
+    .domains-intro {
         flex-direction: column;
     }
 
@@ -1137,7 +1299,8 @@ textarea {
     }
 
     .about-intro h1,
-    .projects-intro h1 {
+    .projects-intro h1,
+    .domains-intro h1 {
         font-size: clamp(2.25rem, 7vw, 3.5rem);
     }
 
@@ -1147,12 +1310,16 @@ textarea {
     }
 
     .about-main h2,
-    .projects-main .project-group > h2 {
+    .projects-main .project-group > h2,
+    .domain-section > h2,
+    .domain-sources h2 {
         font-size: 1.75rem;
     }
 
     .about-main .eyebrow,
-    .projects-intro .eyebrow {
+    .projects-intro .eyebrow,
+    .domains-intro .eyebrow,
+    .domain-card .eyebrow {
         font-size: 0.875rem;
     }
 
@@ -1171,7 +1338,9 @@ textarea {
     .about-skills,
     .about-life,
     .future-self,
-    .artifact-index {
+    .artifact-index,
+    .domain-card,
+    .domain-sources {
         padding: 1.5rem;
     }
 
@@ -1184,7 +1353,8 @@ textarea {
         margin-bottom: 2rem;
     }
 
-    .projects-intro {
+    .projects-intro,
+    .domains-intro {
         align-items: stretch;
         gap: 2rem;
         padding: 1rem 0 2rem;
@@ -1192,18 +1362,21 @@ textarea {
     }
 
     .projects-intro-content,
+    .domains-intro-content,
     .artifact-index {
         flex: none;
         width: 100%;
         max-width: none;
     }
 
-    .projects-intro .subtitle {
+    .projects-intro .subtitle,
+    .domains-intro .subtitle {
         font-size: 1.125rem;
         text-align: left;
     }
 
-    .projects-main .project-group {
+    .projects-main .project-group,
+    .domain-section {
         margin-bottom: 3rem;
     }
 
@@ -1225,7 +1398,9 @@ textarea {
         font-size: 1.5rem;
     }
 
-    .projects-main .card p {
+    .projects-main .card p,
+    .domain-card p,
+    .domain-sources p {
         font-size: 1rem;
         text-align: left;
     }
@@ -1238,6 +1413,33 @@ textarea {
         max-height: 400px;
         font-size: 0.85rem;
         padding: 1rem;
+    }
+
+    .domain-grid,
+    .community-grid {
+        grid-template-columns: minmax(0, 1fr);
+        gap: 1.5rem;
+    }
+
+    .domain-card h3 {
+        font-size: 1.75rem;
+    }
+
+    .domain-card h4 {
+        font-size: 1.125rem;
+    }
+
+    .technology-table {
+        font-size: 1rem;
+    }
+
+    .technology-table th,
+    .technology-table td {
+        padding: 0.75rem;
+    }
+
+    .sources-list a {
+        font-size: 1rem;
     }
 }
 
@@ -1266,7 +1468,10 @@ textarea {
     .about-life,
     .future-self,
     .projects-main .card,
-    .artifact-index {
+    .artifact-index,
+    .domain-card,
+    .domain-sources,
+    .community-item {
         padding: 1rem;
     }
 
@@ -1280,6 +1485,10 @@ textarea {
 
     .artifact-links a {
         padding: 1rem 0.5rem;
+    }
+
+    .domain-card h3 {
+        font-size: 1.5rem;
     }
 }
 
