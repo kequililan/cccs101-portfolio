@@ -1,145 +1,430 @@
+
 <!DOCTYPE html>
 <html lang="en">
 <head>
     <meta charset="UTF-8">
-    
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>E-Portfolio Components | CCCS 101 Example</title>
+    <meta name="description" content="Academic artifacts and computing activities by Ken Ezekiel N. Quililan.">
+    <title>Projects | Ken Ezekiel N. Quililan</title>
     <link rel="stylesheet" href="css/style.css">
 </head>
 <body>
+    <a class="skip-link" href="#main-content">Skip to main content</a>
 
-<a class="skip-link" href="#main-content">Skip to main content</a>
+    <header class="site-header">
+        <div class="logo">
+            <a href="index.html">
+                <img src="assets/images/cherry-logo.png"
+                     alt="Ken's portfolio home">
+            </a>
+        </div>
 
-<header class="site-header">
-    <div class="logo">
-        <a href="index.html">CCCS 101 Portfolio</a>
-    </div>
+        <nav class="main-nav" aria-label="Main Navigation">
+            <ul class="nav-links">
+                <li><a href="index.html">Home</a></li>
+                <li><a href="about.html">About</a></li>
+                <li><a href="projects.html" class="active" aria-current="page">Projects</a></li>
+                <li><a href="domains.html">Domains</a></li>
+                <li><a href="reflections.html">Reflections</a></li>
+                <li><a href="contact.html">Contact</a></li>
+            </ul>
+        </nav>
+    </header>
 
-<nav class="main-nav" aria-label="Main Navigation">
-    <ul class="nav-links">
-        <li><a href="index.html">Home</a></li>
-        <li><a href="about.html">About</a></li>
-        <li><a href="projects.html">Projects</a></li>
-        <li><a href="domains.html" class="active" aria-current="page">Domains</a></li>
-        <li><a href="reflections.html">Reflections</a></li>
-        <li><a href="contact.html">Contact</a></li>
-    </ul>
-</nav>
+    <main id="main-content" class="container projects-main">
 
-</header>
+        <section class="hero-section projects-intro">
+            <div class="projects-intro-content">
+                <p class="eyebrow">My Projects</p>
 
-<main id="main-content" class="container">
+                <h1>
+                    Turning concepts<br>
+                    <span class="accent-text">into practice.</span>
+                </h1>
 
-    <section class="hero-section">
-        <h1>E-Portfolio Components</h1>
-        <p class="subtitle">Every HTML and CSS example from the e-portfolio lesson on one page</p>
-    </section>
+                <p class="subtitle">
+                    A collection of activities that demonstrate my understanding
+                    of computing fundamentals, problem-solving, data representation,
+                    and network communication. Each artifact represents an opportunity
+                    to apply what I have learned throughout my Computer Science journey.
+                </p>
+            </div>
 
-    <section class="project-group">
-        <h2>Artifact Cards</h2>
-        <div class="cards-grid">
+            <aside class="artifact-index" aria-labelledby="artifact-index-heading">
+                <h2 id="artifact-index-heading">Explore My Work</h2>
 
-<article class="card">
-    <h3>Payroll Computation Flowchart</h3>
-    <p class="artifact-meta">Laboratory Exercise 1 | Flowchart | Skills: sequence, input and output</p>
-    <figure>
-        <img src="assets/images/payroll-flowchart.webp" alt="Flowchart that starts, inputs hours and rate, computes gross pay as hours times rate, subtracts deductions to get net pay, displays net pay, and ends" width="800" height="450">
-        <figcaption>Payroll flowchart drawn with ISO symbols.</figcaption>
-    </figure>
-    <p><strong>What I did:</strong> I turned a part-time worker's payslip into a flowchart, using parallelograms for input and output and rectangles for the gross and net pay computations.</p>
-    <p><strong>What I learned:</strong> Computing net pay before gross pay gives a wrong answer, so the order of steps is part of the logic.</p>
-</article>
+                <div class="artifact-stats">
+                    <div class="artifact-stat">
+                        <strong>06</strong>
+                        <span>Artifacts</span>
+                    </div>
 
-<article class="card">
-    <h3>Morning Commute Algorithm</h3>
-    <p class="artifact-meta">Laboratory Exercise 1 | Pseudocode | Skills: selection, decomposition</p>
-    <pre><code>START
-INPUT minutesLeft, cash
-IF minutesLeft &lt; 15 AND cash &gt;= 40 THEN
-    DISPLAY "Ride a tricycle"
-ELSE IF cash &gt;= 15 THEN
-    DISPLAY "Ride a jeepney"
-ELSE
-    DISPLAY "Walk and leave earlier tomorrow"
-END IF
+                    <div class="artifact-stat">
+                        <strong>03</strong>
+                        <span>Categories</span>
+                    </div>
+                </div>
+
+                <nav aria-label="Project categories">
+                    <ul class="artifact-links">
+                        <li>
+                            <a href="#computational-thinking">
+                                <div>
+                                    <strong>Computational Thinking</strong>
+                                    <span>2 artifacts</span>
+                                </div>
+                                <span class="index-arrow" aria-hidden="true">&darr;</span>
+                            </a>
+                        </li>
+
+                        <li>
+                            <a href="#systems-cli">
+                                <div>
+                                    <strong>Computer Systems and CLI</strong>
+                                    <span>2 artifacts</span>
+                                </div>
+                                <span class="index-arrow" aria-hidden="true">&darr;</span>
+                            </a>
+                        </li>
+
+                        <li>
+                            <a href="#networking-security">
+                                <div>
+                                    <strong>Networking and Security</strong>
+                                    <span>2 artifacts</span>
+                                </div>
+                                <span class="index-arrow" aria-hidden="true">&darr;</span>
+                            </a>
+                        </li>
+                    </ul>
+                </nav>
+            </aside>
+        </section>
+
+        <section id="computational-thinking" class="project-group">
+            <h2>Computational Thinking</h2>
+
+            <p class="group-description">
+                Breaking down problems and developing logical solutions
+                through algorithms, decision-making, and flowcharts.
+            </p>
+
+            <div class="cards-grid">
+
+                <article class="card">
+                    <h3>Bicol River Flood Alert Flowchart</h3>
+
+                    <p class="artifact-meta">
+                        Weeks 3–4 | Flowchart | Algorithm design,
+                        decision-making, and problem-solving
+                    </p>
+
+                    <figure>
+                        <a href="assets/images/bicol-river-flood-flowchart.webp"
+                           target="_blank"
+                           rel="noopener noreferrer">
+                            <img src="assets/images/bicol-river-flood-flowchart.webp"
+                                 alt="Flowchart illustrating twelve-hour river monitoring and four flood warning classifications"
+                                 width="1200"
+                                 height="1946"
+                                 loading="lazy">
+                        </a>
+
+                        <figcaption>
+                            Visual representation of the Bicol River Flood
+                            Alert algorithm. Select the image to view it at full size.
+                        </figcaption>
+                    </figure>
+
+                    <p>
+                        <strong>What I did:</strong>
+                        I created a flowchart that illustrates how a flood
+                        monitoring algorithm classifies river water levels
+                        and produces a summary after twelve hours of monitoring.
+                    </p>
+
+                    <p>
+                        <strong>What I learned:</strong>
+                        I learned how flowchart symbols, decisions, and loops
+                        can make a complicated process easier to understand
+                        and follow.
+                    </p>
+                </article>
+
+                <article class="card">
+                    <h3>Bicol River Flood Alert Pseudocode</h3>
+
+                    <p class="artifact-meta">
+                        Weeks 3–4 | Pseudocode | Decomposition,
+                        conditional logic, and iteration
+                    </p>
+
+                    <pre tabindex="0" aria-label="Bicol River Flood Alert pseudocode"><code>ALGORITHM BicolRiverFloodAlert
+BEGIN
+    SET total_level &lt;- 0.00
+    SET peak_level &lt;- 0.00
+    SET critical_hours &lt;- 0
+    SET previous_level &lt;- 0.00
+
+    FOR hour &lt;- 1 TO 12 STEP 1 DO
+        PROMPT "Enter water level for hour ", hour, ": "
+        INPUT water_level
+
+        SET total_level &lt;- total_level + water_level
+
+        IF water_level &lt; 3.0 THEN
+            SET status &lt;- "NORMAL (Green Light)"
+            DISPLAY "STATUS: NORMAL (Green Light)"
+
+        ELSE IF water_level &lt; 5.0 THEN
+            SET status &lt;- "ALERT (Yellow Light)"
+            SET rise_rate &lt;- water_level - previous_level
+            DISPLAY "STATUS: ALERT (Yellow Light)"
+            DISPLAY "Rise Rate: ", rise_rate, " m/hr"
+
+        ELSE IF water_level &lt; 7.0 THEN
+            SET status &lt;- "PRE-EVACUATION (Orange Light)"
+            DISPLAY "STATUS: PRE-EVACUATION (Orange Light)"
+            DISPLAY "Sound pulsed warning siren."
+
+        ELSE
+            SET status &lt;- "CRITICAL EVACUATION (Red Light)"
+            DISPLAY "STATUS: CRITICAL EVACUATION (Red Light)"
+            DISPLAY "Trigger continuous siren."
+            DISPLAY "Send SMS emergency broadcast."
+            SET critical_hours &lt;- critical_hours + 1
+        ENDIF
+
+        IF water_level &gt; peak_level THEN
+            SET peak_level &lt;- water_level
+        ENDIF
+
+        SET previous_level &lt;- water_level
+    ENDFOR
+
+    SET average_level &lt;- total_level / 12
+
+    DISPLAY "===== 12-HOUR FLOOD MONITORING SUMMARY ====="
+    DISPLAY "Peak Water Level: ", peak_level, " m"
+    DISPLAY "Average Water Level: ", average_level, " m"
+    DISPLAY "Total Hours in Critical Status: ", critical_hours
 END</code></pre>
-    <p><strong>What I did:</strong> I wrote pseudocode that chooses how I get to campus, based on the minutes left before class and the cash in my wallet.</p>
-    <p><strong>What I learned:</strong> The order of the conditions matters. If the jeepney check came first, the tricycle branch would never run.</p>
-</article>
 
-        </div>
-    </section>
+                    <p>
+                        <strong>What I did:</strong>
+                        I developed a pseudocode algorithm that processes
+                        twelve hourly water level readings, identifies warning
+                        categories, and calculates the peak and average water levels.
+                    </p>
 
-    <section class="project-group">
-        <h2>Reflection Block</h2>
+                    <p>
+                        <strong>What I learned:</strong>
+                        I learned how variables, conditional statements,
+                        and loops work together to solve problems that
+                        involve repeated inputs and different conditions.
+                    </p>
+                </article>
 
-<article class="reflection">
-    <h3>The Farm Drone Case Study</h3>
-    <p class="artifact-meta">Laboratory Exercise 5 | Ethics case study</p>
-    <p><strong>What happened:</strong> My group analyzed a company whose crop-monitoring drones also filmed backyards and trained face recognition without consent. I mapped the stakeholders and matched each problem to the ACM Code of Ethics.</p>
-    <p><strong>So what:</strong> I first thought the drones were fine because they saved farmers money. The case showed me that a useful system can still cause harm when the people it records are never asked.</p>
-    <p><strong>Now what:</strong> Before I build any app that collects data, I will write down what data it needs, and leave out the rest.</p>
-</article>
+            </div>
 
-    </section>
+            <p class="artifact-note">
+                The flood alert algorithm is an academic simulation.
+                Its water level thresholds are not official evacuation guidelines.
+            </p>
+        </section>
 
-    <section class="project-group">
-        <h2>Domain Card and Accessible Table</h2>
-        <div class="cards-grid">
+        <section id="systems-cli" class="project-group">
+            <h2>Computer Systems and CLI</h2>
 
-<article class="card">
-    <h3>Disaster Risk Reduction: Flood Warnings</h3>
-    <p class="artifact-meta">Field 2 | Environmental computing</p>
-    <p><strong>What computing does:</strong> River level sensors and rain gauges send readings to a server, which compares them with alert thresholds and sends SMS warnings.</p>
-    <p><strong>Why it matters here:</strong> Towns in the Bicol River basin get earlier warnings, so families in low-lying areas can evacuate before the water rises.</p>
-</article>
+            <p class="group-description">
+                Exploring how computers represent numerical values and
+                characters through different forms of digital data.
+            </p>
 
-        </div>
+            <div class="cards-grid">
 
-<div class="table-wrap" tabindex="0" role="region" aria-labelledby="llm-table-caption">
-<table>
-    <caption id="llm-table-caption">One benefit and one risk of Large Language Models</caption>
-    <thead>
-        <tr>
-            <th scope="col">Aspect</th>
-            <th scope="col">Example</th>
-            <th scope="col">What a responsible user does</th>
-        </tr>
-    </thead>
-    <tbody>
-        <tr>
-            <th scope="row">Benefit</th>
-            <td>Explains a hard idea, such as Flexbox axes, in simpler words and with new examples until it makes sense.</td>
-            <td>Uses it as a tutor, then writes the code alone.</td>
-        </tr>
-        <tr>
-            <th scope="row">Risk</th>
-            <td>Hallucination: it can invent facts, sources, or code functions that do not exist.</td>
-            <td>Checks every claim against a trusted source before using it.</td>
-        </tr>
-    </tbody>
-</table>
-</div>
+                <article class="card">
+                    <h3>Number System Conversion</h3>
 
-    </section>
+                    <p class="artifact-meta">
+                        Weeks 5–6 | Lesson-based Python activity |
+                        Number systems and data representation
+                    </p>
 
-<aside class="quick-facts">
-    <h2>Sources</h2>
-    <ul class="source-list">
-        <li><a href="https://www.pagasa.dost.gov.ph/" target="_blank" rel="noopener noreferrer">PAGASA: weather and flood information</a></li>
-        <li><a href="https://doh.gov.ph/" target="_blank" rel="noopener noreferrer">Department of Health</a></li>
-        <li><a href="https://privacy.gov.ph/" target="_blank" rel="noopener noreferrer">National Privacy Commission</a></li>
-        <li><cite>Applied Computing Domains, Emerging Technologies, and Professional Ethics</cite>, CCCS 101 lesson</li>
-    </ul>
-</aside>
+                    <figure>
+                        <a href="assets/images/number_conversion.webp"
+                           target="_blank"
+                           rel="noopener noreferrer">
+                            <img src="assets/images/number_conversion.webp"
+                                 alt="Python program and terminal output showing decimal, binary, octal, and hexadecimal representations"
+                                 width="1200"
+                                 height="789"
+                                 loading="lazy">
+                        </a>
 
-</main>
+                        <figcaption>
+                            Converting decimal numbers into binary,
+                            octal, and hexadecimal using Python.
+                        </figcaption>
+                    </figure>
 
-<footer class="site-footer">
-    <p>&copy; 2026 Student Name | Camarines Sur Polytechnic Colleges, Nabua, Camarines Sur.</p>
-    <p>Built with Semantic HTML5 and Vanilla CSS. Validated via W3C Standards.</p>
-</footer>
+                    <p>
+                        <strong>What I did:</strong>
+                        I used a Python program to convert a decimal number
+                        into its binary, octal, and hexadecimal equivalents
+                        using formatted output.
+                    </p>
+
+                    <p>
+                        <strong>What I learned:</strong>
+                        I learned that the same numerical value can be
+                        represented using different number systems,
+                        depending on their base and available digits.
+                    </p>
+                </article>
+
+                <article class="card">
+                    <h3>Character Encoding</h3>
+
+                    <p class="artifact-meta">
+                        Weeks 5–6 | Lesson-based Python activity |
+                        Unicode, UTF-8, and data representation
+                    </p>
+
+                    <figure>
+                        <a href="assets/images/character_encoding.webp"
+                           target="_blank"
+                           rel="noopener noreferrer">
+                            <img src="assets/images/character_encoding.webp"
+                                 alt="Python program displaying characters, Unicode code points, and UTF-8 byte values"
+                                 width="1200"
+                                 height="787"
+                                 loading="lazy">
+                        </a>
+
+                        <figcaption>
+                            Examining how characters are represented
+                            through Unicode and UTF-8 encoding.
+                        </figcaption>
+                    </figure>
+
+                    <p>
+                        <strong>What I did:</strong>
+                        I used Python to examine characters from a text
+                        input and display their corresponding Unicode
+                        code points and UTF-8 bytes.
+                    </p>
+
+                    <p>
+                        <strong>What I learned:</strong>
+                        I learned that computers represent characters
+                        using numerical values and that some characters
+                        require more UTF-8 bytes than others.
+                    </p>
+                </article>
+
+            </div>
+        </section>
+
+        <section id="networking-security" class="project-group">
+            <h2>Networking and Security</h2>
+
+            <p class="group-description">
+                Understanding how computers communicate, how network
+                protocols operate, and how secure connections protect
+                information during transmission.
+            </p>
+
+            <div class="cards-grid">
+
+                <article class="card">
+                    <h3>HTTP and HTTPS Analysis</h3>
+
+                    <p class="artifact-meta">
+                        Weeks 7–8 | Command-line activity |
+                        Web protocols, response headers, and secure communication
+                    </p>
+
+                    <figure>
+                        <a href="assets/images/http-https-analysis.webp"
+                           target="_blank"
+                           rel="noopener noreferrer">
+                            <img src="assets/images/http-https-analysis.webp"
+                                 alt="Terminal output showing HTTP and HTTPS requests and response headers using curl"
+                                 width="1200"
+                                 height="901"
+                                 loading="lazy">
+                        </a>
+
+                        <figcaption>
+                            Inspecting web server responses and
+                            connection information using curl.
+                        </figcaption>
+                    </figure>
+
+                    <p>
+                        <strong>What I did:</strong>
+                        I executed curl commands to inspect HTTP and HTTPS
+                        requests and examine the response headers and
+                        connection information returned by a web server.
+                    </p>
+
+                    <p>
+                        <strong>What I learned:</strong>
+                        I learned that HTTPS uses encryption to protect
+                        communication between clients and servers, while
+                        ordinary HTTP does not provide that protection.
+                    </p>
+                </article>
+
+                <article class="card">
+                    <h3>TCP and UDP Connection Monitoring</h3>
+
+                    <p class="artifact-meta">
+                        Weeks 7–8 | Command-line activity |
+                        Transport protocols, port addressing, and network monitoring
+                    </p>
+
+                    <figure>
+                        <a href="assets/images/network-connections.webp"
+                           target="_blank"
+                           rel="noopener noreferrer">
+                            <img src="assets/images/network-connections.webp"
+                                 alt="Netstat output showing TCP and UDP entries, port numbers, and TCP connection states"
+                                 width="1200"
+                                 height="892"
+                                 loading="lazy">
+                        </a>
+
+                        <figcaption>
+                            Observing network connections and listening
+                            ports using the netstat command.
+                        </figcaption>
+                    </figure>
+
+                    <p>
+                        <strong>What I did:</strong>
+                        I used the netstat command to identify TCP and UDP
+                        entries, network addresses, listening ports, and
+                        connection states on my computer.
+                    </p>
+
+                    <p>
+                        <strong>What I learned:</strong>
+                        I learned how network protocols and port numbers
+                        help computers communicate and direct data to
+                        the appropriate applications.
+                    </p>
+                </article>
+
+            </div>
+        </section>
+
+    </main>
+
+    <footer class="site-footer">
+        <p>&copy; 2026 Ken Ezekiel N. Quililan</p>
+        <p>BSCS 1-A | CCCS 101 Introduction to Computing</p>
+    </footer>
 </body>
 </html>
-
